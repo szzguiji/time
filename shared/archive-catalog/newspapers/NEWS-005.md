@@ -14,3 +14,11 @@
 
 ## 下一步
 索取11月19日原报标题/版次/页码；交叉核对数字、公司名单。
+
+
+## V3.0原报定向获取
+- 原报目标：Chicago Tribune, 1883-11-19, p.1, “Standard Time”。
+- Chicago Public Library的Chicago Tribune Historical Archive覆盖1849–2012；另有1881–1884年微缩胶片，需预约：https://www.chipublib.org/chicago-newspapers-on-microfilm/。
+- 微缩胶片咨询：ngpnews@chipublib.org；312-747-4366。
+- 转录记载旧芝加哥时间12:00停钟，9分32秒后新标准时间为12:00；部分铁路没有当天切换。
+- 尚未取得原报扫描。
