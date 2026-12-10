@@ -60,7 +60,7 @@
 - 数字文本：https://www.gutenberg.org/cache/epub/17759/pg17759-images.html
 - 原版扫描PDF：https://www.ucolick.org/~sla/leapsecs/imc1884.pdf
 - 逐页TIFF目录：https://www.ucolick.org/~sla/leapsecs/scans-meridian/
-- 重点印刷页：艾伦发言102–104；Final Act 199–203；11月1日改票记录205–206。
+- 重点印刷页：艾伦发言102–104；Final Act 199–203；11月1日改票记录205–206；美国国会1882-08-03授权法案附录I，印刷页209–210。
 - 原文在美国属于公有领域；仍保留扫描来源与馆藏/扫描者说明。
 - 状态：公开扫描入口已定位；本执行环境下载失败；未保存本地文件。
 
