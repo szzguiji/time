@@ -1,5 +1,8 @@
 # A｜导演方案
 
+- [V3.2导演方案](director-plan-v3.2.md)：当前创意验证入口，用户授权编制，待试读与样片后再锁定制作。
+- [V3.1创意提案](creative-treatment-v3.1.md)：保留对照。
+
 - [V3.0正式导演策划稿](director-plan-v3.0.md)：当前创作版本。
 - [V3.0史料锁定表](v3.0-source-lock.md)：镜头主张、原始来源、冲突与边界。
 - [V2.0原文](director-plan-v2.0.md)：保留的历史基线，不覆盖、不删除。
