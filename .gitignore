@@ -1,0 +1,31 @@
+# Local environments / credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store
+Thumbs.db
+__pycache__/
+.venv/
+node_modules/
+
+# Large generated files, caches and local media (keep manifests in Git)
+**/renders/
+**/exports/
+**/cache/
+**/proxies/
+**/media-local/
+**/autosave/
+*.blend1
+*.blend2
+*.tmp
+*.mp4
+*.mov
+*.mxf
+*.avi
+*.wav
+*.aiff
+*.blend
+*.aep
+*.aepx
