@@ -7,7 +7,9 @@
 - DOC-007：Holden 1877原刊BHL卷已定位，未保存本地。
 - DOC-012：Illinois State Archives官方手稿图像预览已定位，未取得高分辨率母版。
 - NEWS-001：NYT同期报道转录已阅，原版刊期和页码待核。
-- NEWS-005：Chicago Tribune同期报道转录已阅，原报待取。
+- NEWS-005：Chicago Tribune 1883-11-19同期报道转录已阅，原报待取。
+- NEWS-006：Chicago Tribune 1883-10-02五分区公告转录已阅，原报待取。
+- NEWS-007：The Inter Ocean 1883-10-12会议报道转录已阅，原报待取。
 - MAP-005：NYPL艾伦标准时间地图馆藏线索已定位，具体数字化对象及权利待确认。
 
 ## 验收表

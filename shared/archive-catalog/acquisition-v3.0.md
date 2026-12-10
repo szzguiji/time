@@ -30,7 +30,7 @@
 - Chicago Public Library确认Chicago Tribune Historical Archive覆盖1849–2012，且Harold Washington Library Center有1881–1884年报纸微缩胶片：https://www.chipublib.org/chicago-newspapers-on-microfilm/
 - 联系：ngpnews@chipublib.org；312-747-4366。馆方页面说明微缩胶片需预约。
 - 获取方式：查询历史报纸数据库或预约微缩胶片；请求包含报头、日期、页码、文章及必要上下文的整版高分辨率复制件。
-- 必须核对：12:00停钟、9分32秒后标准时间为12:00、四家未当天采用的铁路名单、原报是否有配图。
+- 必须核对：12:00停钟、9分32秒后标准时间为12:00、四家未当天采用的铁路名单、原报是否有配图。并一并取得NEWS-006（1883-10-02 Chicago Tribune五分区公告）与NEWS-007（1883-10-12 Inter Ocean铁路时间会议报道）的原报版面。
 - 状态：同期转录已阅；原报未取得。
 
 ### P0-4｜艾伦个人档案精选件（DOC-008/009/010/011、MAP-005）
@@ -46,6 +46,13 @@
 - NYPL数字集合检索到一件“Standard Railway Time (outline map)”数字化地图：https://old-digitalcollections.nypl.org/collections/william-frederick-allen-papers-1870-1894-bulk-1879-1894 。需请馆方提供具体对象永久链接、原始分辨率、媒体级权利状态及是否为Folder 8同一地图。
 - 权利问题：确认商业纪录片、裁切/动画、缩放和宣传静帧使用条件；不得仅凭外部镜像标注CC0就批准使用。
 - 状态：目录已定位；具体原件未取得；未发送申请。
+
+### P0-5｜1883年铁路时间会议同期报纸原版（NEWS-006/007）
+- Chicago Tribune, 1883-10-02：五个拟议分区公告，原报页码待查。
+- The Inter Ocean, 1883-10-12：报道10月11日General Railway Time Convention在Grand Pacific Hotel举行，约30家公司代表、约78,000英里线路，原报页码待查。
+- Chicago Public Library列出Chicago Tribune Historical Archive（1849–2012）、Newspapers.com Illinois Collection中的Inter Ocean（1872–1914），并列有1881–1884年两报微缩胶片：https://www.chipublib.org/chicago-newspapers-on-microfilm/
+- 联系：ngpnews@chipublib.org；312-747-4366。
+- 获取方式：与NEWS-005一起申请三份原报整版/文章页；请求保留报头、日期、页码和上下文。状态：转录已阅，原报未取。
 
 ## 二、P1：公开扫描源与技术文献
 
