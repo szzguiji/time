@@ -1,7 +1,6 @@
 # B｜分镜
 
-存放本作品的分镜及动画镜头清单。使用[分镜模板](../../templates/storyboard.md)。
+- [样片测试分镜 V0.2](sample-tests-v0.2.md)：以 V0.4.3 评审稿为候选依据；A 70秒、B 20秒、C 25秒，B/C 暂不渲染。
+- [样片测试分镜 V0.1](sample-tests-v0.1.md)：保留的 V0.4.1 历史分镜，不作为本轮执行稿。
 
-- [样片测试分镜 V0.1](sample-tests-v0.1.md)：基于导演方案 V0.4.1，包含 TEST A（60秒）、TEST B（20秒）、TEST C（25秒）及开场／尾声镜像静帧对照。当前为待审分镜稿，尚未制作动画或完成观众测试。
-
-当前状态：尚无正式分镜锁定；下一道闸门是 TEST A 低保真 animatic 与无旁白理解测试。
+[制作包](../production/TASK-B-001/README.md)；[分镜模板](../../templates/storyboard.md)。V0.2 是待审执行草案，尚无动画或观众验收。
