@@ -1,15 +1,17 @@
 # A｜历史叙事版
 
-当前创意验证入口（尚未锁定制作）：[V3.3.1导演方案](director/director-plan-v3.3.1.md) · [完整脚本](script/director-script-v3.3.1.md) · [时间轴CSV](storyboard/timeline-v3.3.1.csv) · [修订记录](production/revision-log-v3.3.1.md)。零付费档案采购。V3.3原稿与V3.2及更早版本均保留，不覆盖。
+当前旁白终修版本：**V3.3.2**（保留V3.3.1史实精修底稿；本轮只改旁白语言）。
 
-V3.3.1沿用V3.3的七章节、27段与12分钟结构，仅做史实精修、措辞校准和配音统计澄清；当前待试读、逐镜分镜与样片验证，尚未获正式制作锁定。未取得原件或权利未核实的画面不得进入公开成片。
+当前创意验证入口（尚未锁定制作）：[V3.3.2导演方案](director/director-plan-v3.3.2.md) · [完整脚本](script/director-script-v3.3.2.md) · [时间轴CSV](storyboard/timeline-v3.3.2.csv) · [修订记录](production/revision-log-v3.3.2.md)。零付费档案采购。V3.3原稿与V3.2及更早版本均保留，不覆盖。
+
+V3.3.1沿用V3.3的七章节、27段与12分钟结构，沿用V3.3.1史实修订，只做旁白语言终修；当前待试读、逐镜分镜与样片验证，尚未获正式制作锁定。未取得原件或权利未核实的画面不得进入公开成片。
 
 ## 历史版本与研究基线
 
-- [导演方案 V3.3.1](director/director-plan-v3.3.1.md)：当前创意验证入口。
-- [完整脚本 V3.3.1](script/director-script-v3.3.1.md)
-- [导演时间轴 V3.3.1](storyboard/timeline-v3.3.1.csv)
-- [V3.3.1修订记录](production/revision-log-v3.3.1.md)
+- [导演方案 V3.3.1](director/director-plan-v3.3.2.md)：当前创意验证入口。
+- [完整脚本 V3.3.1](script/director-script-v3.3.2.md)
+- [导演时间轴 V3.3.1](storyboard/timeline-v3.3.2.csv)
+- [V3.3.1修订记录](production/revision-log-v3.3.2.md)
 - [导演方案 V3.2](director/director-plan-v3.2.md)
 - [完整脚本 V3.2](script/director-script-v3.2.md)
 - [时间轴 V3.2](storyboard/timeline-v3.2.csv)
@@ -24,4 +26,4 @@ V3.3.1沿用V3.3的七章节、27段与12分钟结构，仅做史实精修、措
 - [制作入口](production/README.md)
 - [工作规则](AGENTS.md)
 
-当前阶段：V3.3.1史实精修完成；待试读、逐镜分镜、关键帧与样片验证。未录制配音、未渲染动画、未完成试映。
+当前阶段：V3.3.2旁白终修完成；待试读、逐镜分镜、关键帧与样片验证。未录制配音、未渲染动画、未完成试映。
