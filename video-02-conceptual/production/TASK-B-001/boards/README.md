@@ -1,6 +1,6 @@
 # B · TASK-B-001 静帧审阅
 
-**V0.1 · 2026-12-12 · 待导演／作者审阅**　[技术检查](report.md) · [来源与许可](../asset-manifest.md) · [审阅记录](../sample-review.md)
+**V0.1 · 2026-12-12 · 修改后复审**　[导演初审意见](director-review-v0.1.md) · [技术检查](report.md) · [来源与许可](../asset-manifest.md) · [审阅记录](../sample-review.md)
 
 按 [V0.4.3](../../../director/director-plan-v0.4.3-review.md)、[分镜 V0.2](../../../storyboard/sample-tests-v0.2.md) 和 [视觉规范](../visual-spec.md) 制作。均为导演示意，人物、场景、读数和地图属于思想实验。以下是五个独立视觉测试，排列顺序不代表影片的剪辑顺序。点缩略图可看原尺寸。
 
