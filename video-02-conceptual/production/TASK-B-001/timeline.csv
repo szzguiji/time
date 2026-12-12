@@ -1,5 +1,5 @@
 shot_id,start_s,end_s,duration_s,start_frame,end_frame_exclusive,scene,assets,screen_text,sound_cue,gate
-A01,0,5,5,0,120,黑场与站台浮现,STATION_BASE;SHADOW_S1,思想实验／非真实城市与日期,S01,无解说和历史年份
+A01,0,5,5,0,120,黑场与站台浮现,STATION_BASE;SHADOW_S1,,S01,无屏幕文字；无解说和历史年份
 A02,5,15,10,120,360,第一次到达,STATION_BASE;PERSON_WAIT;CLOCK_STATION;SHADOW_S1;MARK_SQUARE;CHECK_DRAW,09:00,S02,6.5–8秒地点符特写；人物自画勾；等待并离开
 A03,15,25,10,360,600,第二次到达,STATION_BASE;PERSON_TRAVEL;WATCH_ORIGIN;SHADOW_S2;MARK_TRIANGLE;CHECK_DRAW,09:00,S03,17.5–19秒地点符特写；车站钟读数不入画
 A04,25,32,7,600,768,空座位,STATION_BASE;SHADOW_S2,谁迟到了？,S04,25.5–27秒静默；27秒问题出现
