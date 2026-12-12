@@ -1,0 +1,182 @@
+{
+  "source": {
+    "checked": 1680,
+    "unique": 899,
+    "faces": [
+      [
+        156,
+        192
+      ],
+      [
+        420,
+        456
+      ]
+    ],
+    "reversed": 72,
+    "replayed": 240,
+    "stillTail": 24
+  },
+  "wav": {
+    "air": {
+      "format": 1,
+      "channels": 2,
+      "hz": 48000,
+      "bits": 16,
+      "samplesPerChannel": 3360000
+    },
+    "wait": {
+      "format": 1,
+      "channels": 2,
+      "hz": 48000,
+      "bits": 16,
+      "samplesPerChannel": 3360000
+    },
+    "travel": {
+      "format": 1,
+      "channels": 2,
+      "hz": 48000,
+      "bits": 16,
+      "samplesPerChannel": 3360000
+    },
+    "paper": {
+      "format": 1,
+      "channels": 2,
+      "hz": 48000,
+      "bits": 16,
+      "samplesPerChannel": 3360000
+    },
+    "pencil": {
+      "format": 1,
+      "channels": 2,
+      "hz": 48000,
+      "bits": 16,
+      "samplesPerChannel": 3360000
+    },
+    "mix": {
+      "format": 1,
+      "channels": 2,
+      "hz": 48000,
+      "bits": 16,
+      "samplesPerChannel": 3360000
+    }
+  },
+  "mix": {
+    "LUFS": -18.03,
+    "truePeak_dBTP": -2.19,
+    "LRA": 18.5,
+    "samplePeak_dBFS": -3.71,
+    "monoPeak_dBFS": -4.08,
+    "silencePCM": [
+      0,
+      0
+    ],
+    "cutTail": 0
+  },
+  "out/B-test-A-v0.1.mp4": {
+    "codec": "h264",
+    "pix": "yuv420p",
+    "size": [
+      1920,
+      1080
+    ],
+    "fps": "24/1",
+    "frames": 1680,
+    "seconds": 70,
+    "verifiedPTS": 1680,
+    "sha256": "db7fcb777371dc22c8d1043bf4eadf9ace0f2a11ab23ea0db1aaf68b672dc654",
+    "audio": {
+      "codec": "aac",
+      "hz": 48000,
+      "channels": 2,
+      "seconds": 70,
+      "LUFS": -18.27,
+      "truePeak_dBTP": -1.72,
+      "LRA": 18.3,
+      "samplePeak_dBFS": -2.26,
+      "monoPeak_dBFS": -4.19,
+      "silencePCM": [
+        0,
+        0
+      ],
+      "cutTail": 0
+    }
+  },
+  "out/B-test-A-prologue-v0.1.mp4": {
+    "codec": "h264",
+    "pix": "yuv420p",
+    "size": [
+      1920,
+      1080
+    ],
+    "fps": "24/1",
+    "frames": 1080,
+    "seconds": 45,
+    "verifiedPTS": 1080,
+    "sha256": "635fa04cb88dac7b95e4f02120ad8fa2ffbd1e178842ce76210e53bcc5924a90",
+    "audio": {
+      "codec": "aac",
+      "hz": 48000,
+      "channels": 2,
+      "seconds": 45,
+      "LUFS": -17.97,
+      "truePeak_dBTP": -1.72,
+      "LRA": 18.3,
+      "samplePeak_dBFS": -2.26,
+      "monoPeak_dBFS": -4.19,
+      "silencePCM": [
+        0
+      ],
+      "cutTail": 0
+    }
+  },
+  "out/B-test-A-muted-v0.1.mp4": {
+    "codec": "h264",
+    "pix": "yuv420p",
+    "size": [
+      1920,
+      1080
+    ],
+    "fps": "24/1",
+    "frames": 1680,
+    "seconds": 70,
+    "verifiedPTS": 1680,
+    "sha256": "66bce31369208a94e94afcc69a7a07a8790fa6e66c5872df3cdc425808ca25ac",
+    "audio": null
+  },
+  "muteScan": {
+    "decodedFrames": 1680,
+    "changesAbove20": [
+      156,
+      192,
+      204,
+      248,
+      420,
+      456,
+      468,
+      512,
+      768,
+      840,
+      1080,
+      1200,
+      1218,
+      1236,
+      1242,
+      1264,
+      1350,
+      1368,
+      1374,
+      1396
+    ]
+  },
+  "representatives": [
+    108,
+    170,
+    436,
+    699,
+    894,
+    1044,
+    1188,
+    1468,
+    1679
+  ]
+}

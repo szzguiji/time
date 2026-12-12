@@ -1,0 +1,50 @@
+ffmpeg -hide_banner -i out/audio/mix.wav -vn -af loudnorm=I=-18:TP=-1:LRA=11:print_format=json -f null -
+ffmpeg -hide_banner -i out/audio/mix.wav -vn -af loudnorm=I=-18:TP=-1:LRA=11:print_format=json -f null -
+ffmpeg -hide_banner -i out/audio/mix.wav -vn -af loudnorm=I=-18:TP=-1:LRA=11:print_format=json -f null -
+ffmpeg -hide_banner -y -loglevel error -t 70 -i out/B-test-A-muted-v0.1.mp4 -t 70 -i out/audio/mix.wav -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 256k -ar 48000 -ac 2 -movflags +faststart out/B-test-A-v0.1.mp4
+ffmpeg -hide_banner -y -loglevel error -t 45 -i out/B-test-A-muted-v0.1.mp4 -t 45 -i out/audio/mix.wav -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 256k -ar 48000 -ac 2 -movflags +faststart out/B-test-A-prologue-v0.1.mp4
+ffmpeg -hide_banner -y -loglevel error -i out/audio/mix.wav -vn -c:a pcm_s16le -f wav pipe:1
+ffmpeg -hide_banner -i out/audio/mix.wav -vn -af loudnorm=I=-18:TP=-1:LRA=11:print_format=json -f null -
+ffprobe -v error -count_frames -show_streams -show_format -of json out/B-test-A-v0.1.mp4
+ffprobe -v error -select_streams v:0 -show_packets -show_entries packet=pts_time,data_hash -show_data_hash sha256 -of json out/B-test-A-v0.1.mp4
+ffmpeg -hide_banner -y -loglevel error -i out/B-test-A-v0.1.mp4 -vn -c:a pcm_s16le -f wav pipe:1
+ffmpeg -hide_banner -i out/B-test-A-v0.1.mp4 -vn -af loudnorm=I=-18:TP=-1:LRA=11:print_format=json -f null -
+ffprobe -v error -count_frames -show_streams -show_format -of json out/B-test-A-prologue-v0.1.mp4
+ffprobe -v error -select_streams v:0 -show_packets -show_entries packet=pts_time,data_hash -show_data_hash sha256 -of json out/B-test-A-prologue-v0.1.mp4
+ffmpeg -hide_banner -y -loglevel error -i out/B-test-A-prologue-v0.1.mp4 -vn -c:a pcm_s16le -f wav pipe:1
+ffmpeg -hide_banner -i out/B-test-A-prologue-v0.1.mp4 -vn -af loudnorm=I=-18:TP=-1:LRA=11:print_format=json -f null -
+ffprobe -v error -count_frames -show_streams -show_format -of json out/B-test-A-muted-v0.1.mp4
+ffprobe -v error -select_streams v:0 -show_packets -show_entries packet=pts_time,data_hash -show_data_hash sha256 -of json out/B-test-A-muted-v0.1.mp4
+ffmpeg -hide_banner -y -loglevel error -ss 4.5 -i out/B-test-A-v0.1.mp4 -an -frames:v 1 -c:v png -f image2pipe pipe:1
+ffmpeg -hide_banner -y -loglevel error -ss 7.083333333333333 -i out/B-test-A-v0.1.mp4 -an -frames:v 1 -c:v png -f image2pipe pipe:1
+ffmpeg -hide_banner -y -loglevel error -ss 18.166666666666668 -i out/B-test-A-v0.1.mp4 -an -frames:v 1 -c:v png -f image2pipe pipe:1
+ffmpeg -hide_banner -y -loglevel error -ss 29.125 -i out/B-test-A-v0.1.mp4 -an -frames:v 1 -c:v png -f image2pipe pipe:1
+ffmpeg -hide_banner -y -loglevel error -ss 37.25 -i out/B-test-A-v0.1.mp4 -an -frames:v 1 -c:v png -f image2pipe pipe:1
+ffmpeg -hide_banner -y -loglevel error -ss 43.5 -i out/B-test-A-v0.1.mp4 -an -frames:v 1 -c:v png -f image2pipe pipe:1
+ffmpeg -hide_banner -y -loglevel error -ss 49.5 -i out/B-test-A-v0.1.mp4 -an -frames:v 1 -c:v png -f image2pipe pipe:1
+ffmpeg -hide_banner -y -loglevel error -ss 61.166666666666664 -i out/B-test-A-v0.1.mp4 -an -frames:v 1 -c:v png -f image2pipe pipe:1
+ffmpeg -hide_banner -y -loglevel error -ss 69.95833333333333 -i out/B-test-A-v0.1.mp4 -an -frames:v 1 -c:v png -f image2pipe pipe:1
+ffmpeg -hide_banner -y -loglevel error -i out/B-test-A-muted-v0.1.mp4 -an -vf scale=320:180 -pix_fmt gray -c:v rawvideo -f image2pipe pipe:1
+ffmpeg -hide_banner -y -loglevel error -i out/B-test-A-v0.1.mp4 -vn -f s16le -c:a pcm_s16le pipe:1
+ffmpeg -hide_banner -y -loglevel error -i out/audio/mix.wav -vn -c:a pcm_s16le -f wav pipe:1
+ffmpeg -hide_banner -i out/audio/mix.wav -vn -af loudnorm=I=-18:TP=-1:LRA=11:print_format=json -f null -
+ffprobe -v error -count_frames -show_streams -show_format -of json out/B-test-A-v0.1.mp4
+ffprobe -v error -select_streams v:0 -show_packets -show_entries packet=pts_time,data_hash -show_data_hash sha256 -of json out/B-test-A-v0.1.mp4
+ffmpeg -hide_banner -y -loglevel error -i out/B-test-A-v0.1.mp4 -vn -c:a pcm_s16le -f wav pipe:1
+ffmpeg -hide_banner -i out/B-test-A-v0.1.mp4 -vn -af loudnorm=I=-18:TP=-1:LRA=11:print_format=json -f null -
+ffprobe -v error -count_frames -show_streams -show_format -of json out/B-test-A-prologue-v0.1.mp4
+ffprobe -v error -select_streams v:0 -show_packets -show_entries packet=pts_time,data_hash -show_data_hash sha256 -of json out/B-test-A-prologue-v0.1.mp4
+ffmpeg -hide_banner -y -loglevel error -i out/B-test-A-prologue-v0.1.mp4 -vn -c:a pcm_s16le -f wav pipe:1
+ffmpeg -hide_banner -i out/B-test-A-prologue-v0.1.mp4 -vn -af loudnorm=I=-18:TP=-1:LRA=11:print_format=json -f null -
+ffprobe -v error -count_frames -show_streams -show_format -of json out/B-test-A-muted-v0.1.mp4
+ffprobe -v error -select_streams v:0 -show_packets -show_entries packet=pts_time,data_hash -show_data_hash sha256 -of json out/B-test-A-muted-v0.1.mp4
+ffmpeg -hide_banner -y -loglevel error -ss 4.5 -i out/B-test-A-v0.1.mp4 -an -frames:v 1 -c:v png -f image2pipe pipe:1
+ffmpeg -hide_banner -y -loglevel error -ss 7.083333333333333 -i out/B-test-A-v0.1.mp4 -an -frames:v 1 -c:v png -f image2pipe pipe:1
+ffmpeg -hide_banner -y -loglevel error -ss 18.166666666666668 -i out/B-test-A-v0.1.mp4 -an -frames:v 1 -c:v png -f image2pipe pipe:1
+ffmpeg -hide_banner -y -loglevel error -ss 29.125 -i out/B-test-A-v0.1.mp4 -an -frames:v 1 -c:v png -f image2pipe pipe:1
+ffmpeg -hide_banner -y -loglevel error -ss 37.25 -i out/B-test-A-v0.1.mp4 -an -frames:v 1 -c:v png -f image2pipe pipe:1
+ffmpeg -hide_banner -y -loglevel error -ss 43.5 -i out/B-test-A-v0.1.mp4 -an -frames:v 1 -c:v png -f image2pipe pipe:1
+ffmpeg -hide_banner -y -loglevel error -ss 49.5 -i out/B-test-A-v0.1.mp4 -an -frames:v 1 -c:v png -f image2pipe pipe:1
+ffmpeg -hide_banner -y -loglevel error -ss 61.166666666666664 -i out/B-test-A-v0.1.mp4 -an -frames:v 1 -c:v png -f image2pipe pipe:1
+ffmpeg -hide_banner -y -loglevel error -ss 69.95833333333333 -i out/B-test-A-v0.1.mp4 -an -frames:v 1 -c:v png -f image2pipe pipe:1
+ffmpeg -hide_banner -y -loglevel error -i out/B-test-A-muted-v0.1.mp4 -an -vf scale=320:180 -pix_fmt gray -c:v rawvideo -f image2pipe pipe:1
