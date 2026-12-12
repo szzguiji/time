@@ -1,0 +1,517 @@
+{
+  "stats": {
+    "LUFS": -18.03,
+    "truePeak_dBTP": -2.19,
+    "LRA": 18.5,
+    "samplePeak_dBFS": -3.71,
+    "gain": 1.4256075936021886
+  },
+  "rate": 48000,
+  "seed": 120526,
+  "events": [
+    {
+      "cue": "S01",
+      "kind": "air",
+      "time": 0,
+      "duration": 70,
+      "pan": -0.73,
+      "level": 0.071
+    },
+    {
+      "cue": "S01",
+      "kind": "air",
+      "time": 0,
+      "duration": 70,
+      "pan": 0.73,
+      "level": 0.071
+    },
+    {
+      "cue": "S01",
+      "kind": "wait",
+      "time": 0.26,
+      "duration": 0.43,
+      "pan": -0.68,
+      "level": 0.6026639866259415
+    },
+    {
+      "cue": "S01",
+      "kind": "travel",
+      "time": 0.68,
+      "duration": 0.43,
+      "pan": 0.68,
+      "level": 0.5039193190161139
+    },
+    {
+      "cue": "S01",
+      "kind": "wait",
+      "time": 1.03,
+      "duration": 0.43,
+      "pan": -0.68,
+      "level": 0.595081675605243
+    },
+    {
+      "cue": "S01",
+      "kind": "travel",
+      "time": 1.24,
+      "duration": 0.43,
+      "pan": 0.68,
+      "level": 0.5072815724294633
+    },
+    {
+      "cue": "S01",
+      "kind": "travel",
+      "time": 1.69,
+      "duration": 0.43,
+      "pan": 0.68,
+      "level": 0.5125858725864441
+    },
+    {
+      "cue": "S01",
+      "kind": "wait",
+      "time": 1.81,
+      "duration": 0.43,
+      "pan": -0.68,
+      "level": 0.6397612399673555
+    },
+    {
+      "cue": "S01",
+      "kind": "travel",
+      "time": 2.16,
+      "duration": 0.43,
+      "pan": 0.68,
+      "level": 0.48190792925916615
+    },
+    {
+      "cue": "S01",
+      "kind": "wait",
+      "time": 2.62,
+      "duration": 0.43,
+      "pan": -0.68,
+      "level": 0.5698771561987233
+    },
+    {
+      "cue": "S01",
+      "kind": "travel",
+      "time": 2.77,
+      "duration": 0.43,
+      "pan": 0.68,
+      "level": 0.5480902098033578
+    },
+    {
+      "cue": "S01",
+      "kind": "travel",
+      "time": 3.18,
+      "duration": 0.43,
+      "pan": 0.68,
+      "level": 0.4506375354718417
+    },
+    {
+      "cue": "S01",
+      "kind": "wait",
+      "time": 3.39,
+      "duration": 0.43,
+      "pan": -0.68,
+      "level": 0.6471136044696439
+    },
+    {
+      "cue": "S01",
+      "kind": "travel",
+      "time": 3.66,
+      "duration": 0.43,
+      "pan": 0.68,
+      "level": 0.4896732490170747
+    },
+    {
+      "cue": "S01",
+      "kind": "wait",
+      "time": 4.16,
+      "duration": 0.43,
+      "pan": -0.68,
+      "level": 0.597753775656363
+    },
+    {
+      "cue": "S01",
+      "kind": "travel",
+      "time": 4.28,
+      "duration": 0.43,
+      "pan": 0.68,
+      "level": 0.4700475551452488
+    },
+    {
+      "cue": "S01",
+      "kind": "travel",
+      "time": 4.74,
+      "duration": 0.43,
+      "pan": 0.68,
+      "level": 0.49810369788445535
+    },
+    {
+      "cue": "S02",
+      "kind": "wait",
+      "time": 5.09,
+      "duration": 0.43,
+      "pan": -0.49,
+      "level": 0.9703289311239496
+    },
+    {
+      "cue": "S02",
+      "kind": "wait",
+      "time": 5.61,
+      "duration": 0.43,
+      "pan": -0.49,
+      "level": 0.870711542009376
+    },
+    {
+      "cue": "S02",
+      "kind": "cloth",
+      "time": 6.13,
+      "duration": 0.32,
+      "pan": -0.4,
+      "level": 0.33
+    },
+    {
+      "cue": "S02",
+      "kind": "wait",
+      "time": 6.14,
+      "duration": 0.43,
+      "pan": -0.49,
+      "level": 0.9242402731301262
+    },
+    {
+      "cue": "S02",
+      "kind": "pencil",
+      "time": 8.875,
+      "duration": 0.27,
+      "pan": -0.32,
+      "level": 0.55
+    },
+    {
+      "cue": "S02",
+      "kind": "pencil",
+      "time": 9.165,
+      "duration": 0.45,
+      "pan": -0.32,
+      "level": 0.65
+    },
+    {
+      "cue": "S02",
+      "kind": "wait",
+      "time": 12.18,
+      "duration": 0.43,
+      "pan": -0.57,
+      "level": 0.7473712123051751
+    },
+    {
+      "cue": "S02",
+      "kind": "wait",
+      "time": 12.83,
+      "duration": 0.43,
+      "pan": -0.57,
+      "level": 0.6227456193854566
+    },
+    {
+      "cue": "S02",
+      "kind": "wait",
+      "time": 13.47,
+      "duration": 0.43,
+      "pan": -0.57,
+      "level": 0.7404986978443805
+    },
+    {
+      "cue": "S02",
+      "kind": "wait",
+      "time": 14.13,
+      "duration": 0.43,
+      "pan": -0.57,
+      "level": 0.6699987877748441
+    },
+    {
+      "cue": "S02",
+      "kind": "wait",
+      "time": 14.72,
+      "duration": 0.43,
+      "pan": -0.57,
+      "level": 0.77981899845195
+    },
+    {
+      "cue": "S03",
+      "kind": "travel",
+      "time": 15.11,
+      "duration": 0.43,
+      "pan": 0.56,
+      "level": 0.810601744036423
+    },
+    {
+      "cue": "S03",
+      "kind": "travel",
+      "time": 15.45,
+      "duration": 0.43,
+      "pan": 0.56,
+      "level": 0.6936152334704528
+    },
+    {
+      "cue": "S03",
+      "kind": "travel",
+      "time": 15.78,
+      "duration": 0.43,
+      "pan": 0.56,
+      "level": 0.7630842282718513
+    },
+    {
+      "cue": "S03",
+      "kind": "travel",
+      "time": 16.1,
+      "duration": 0.43,
+      "pan": 0.56,
+      "level": 0.683001652981853
+    },
+    {
+      "cue": "S03",
+      "kind": "travel",
+      "time": 16.41,
+      "duration": 0.43,
+      "pan": 0.56,
+      "level": 0.8048547041353303
+    },
+    {
+      "cue": "S03",
+      "kind": "travel",
+      "time": 16.76,
+      "duration": 0.43,
+      "pan": 0.56,
+      "level": 0.7130557031508069
+    },
+    {
+      "cue": "S03",
+      "kind": "cloth",
+      "time": 16.88,
+      "duration": 0.51,
+      "pan": 0.47,
+      "level": 0.42
+    },
+    {
+      "cue": "S03",
+      "kind": "travel",
+      "time": 17.04,
+      "duration": 0.43,
+      "pan": 0.56,
+      "level": 0.7642403656023088
+    },
+    {
+      "cue": "S03",
+      "kind": "pencil",
+      "time": 19.875,
+      "duration": 0.27,
+      "pan": 0.32,
+      "level": 0.55
+    },
+    {
+      "cue": "S03",
+      "kind": "pencil",
+      "time": 20.165,
+      "duration": 0.45,
+      "pan": 0.32,
+      "level": 0.65
+    },
+    {
+      "cue": "S03",
+      "kind": "cloth",
+      "time": 21.69,
+      "duration": 0.54,
+      "pan": 0.48,
+      "level": 0.3
+    },
+    {
+      "cue": "S03",
+      "kind": "travel",
+      "time": 22.78,
+      "duration": 0.43,
+      "pan": 0.58,
+      "level": 0.6365794522843323
+    },
+    {
+      "cue": "S03",
+      "kind": "travel",
+      "time": 23.09,
+      "duration": 0.43,
+      "pan": 0.58,
+      "level": 0.5798218390923925
+    },
+    {
+      "cue": "S03",
+      "kind": "travel",
+      "time": 23.4,
+      "duration": 0.43,
+      "pan": 0.58,
+      "level": 0.600013971112948
+    },
+    {
+      "cue": "S03",
+      "kind": "travel",
+      "time": 23.72,
+      "duration": 0.43,
+      "pan": 0.58,
+      "level": 0.5090316481330432
+    },
+    {
+      "cue": "S03",
+      "kind": "travel",
+      "time": 24.04,
+      "duration": 0.43,
+      "pan": 0.58,
+      "level": 0.6353284652545117
+    },
+    {
+      "cue": "S03",
+      "kind": "travel",
+      "time": 24.36,
+      "duration": 0.43,
+      "pan": 0.58,
+      "level": 0.5560508725558407
+    },
+    {
+      "cue": "S03",
+      "kind": "travel",
+      "time": 24.68,
+      "duration": 0.43,
+      "pan": 0.58,
+      "level": 0.6205292540411464
+    },
+    {
+      "cue": "S05",
+      "kind": "reverse",
+      "time": 32,
+      "duration": 0.48,
+      "pan": 0.24,
+      "level": 0.88
+    },
+    {
+      "cue": "S05",
+      "kind": "reverse",
+      "time": 33.44,
+      "duration": 0.29,
+      "pan": -0.35,
+      "level": 0.49
+    },
+    {
+      "cue": "S05",
+      "kind": "paper",
+      "time": 35,
+      "duration": 0.85,
+      "pan": -0.07,
+      "level": 0.73
+    },
+    {
+      "cue": "S06",
+      "kind": "landing",
+      "time": 38.04,
+      "duration": 0.44,
+      "pan": 0.05,
+      "level": 1.05
+    },
+    {
+      "cue": "S07",
+      "kind": "pencil",
+      "time": 45.5,
+      "duration": 0.95,
+      "pan": -0.55,
+      "level": 0.41
+    },
+    {
+      "cue": "S07",
+      "kind": "pencil",
+      "time": 46.05,
+      "duration": 0.98,
+      "pan": 0.55,
+      "level": 0.41
+    },
+    {
+      "cue": "S08",
+      "kind": "wait",
+      "time": 50.1,
+      "duration": 0.43,
+      "pan": -0.47,
+      "level": 0.3345169690148905
+    },
+    {
+      "cue": "S08",
+      "kind": "wait",
+      "time": 50.49,
+      "duration": 0.43,
+      "pan": -0.47,
+      "level": 0.31588270099740473
+    },
+    {
+      "cue": "S08",
+      "kind": "wait",
+      "time": 53.86,
+      "duration": 0.43,
+      "pan": -0.47,
+      "level": 0.34502204907629636
+    },
+    {
+      "cue": "S08",
+      "kind": "wait",
+      "time": 54.31,
+      "duration": 0.43,
+      "pan": -0.47,
+      "level": 0.30027078030612314
+    },
+    {
+      "cue": "S08",
+      "kind": "travel",
+      "time": 55.12,
+      "duration": 0.43,
+      "pan": 0.47,
+      "level": 0.3152898618739564
+    },
+    {
+      "cue": "S08",
+      "kind": "travel",
+      "time": 55.46,
+      "duration": 0.43,
+      "pan": 0.47,
+      "level": 0.28318319585616697
+    },
+    {
+      "cue": "S08",
+      "kind": "travel",
+      "time": 55.82,
+      "duration": 0.43,
+      "pan": 0.47,
+      "level": 0.3241415679226164
+    },
+    {
+      "cue": "S08",
+      "kind": "travel",
+      "time": 59.1,
+      "duration": 0.43,
+      "pan": 0.47,
+      "level": 0.2765394821328577
+    },
+    {
+      "cue": "S08",
+      "kind": "travel",
+      "time": 59.44,
+      "duration": 0.43,
+      "pan": 0.47,
+      "level": 0.2904230493255425
+    },
+    {
+      "cue": "S09",
+      "kind": "paper",
+      "time": 65,
+      "duration": 0.78,
+      "pan": -0.17,
+      "level": 0.6
+    },
+    {
+      "cue": "S09",
+      "kind": "paper",
+      "time": 66.03,
+      "duration": 0.9,
+      "pan": 0.16,
+      "level": 0.34
+    }
+  ]
+}

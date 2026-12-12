@@ -2,6 +2,25 @@
 
 **内部文件，不进入动画。** 本清单保留图形、字体、素材、生成方式、来源和许可记录；这些信息用于制作与权利核查，不作为片内字幕、片头片尾卡或史料出处展示。
 
+## TEST A 动态预演 V0.1 · 2026-12-12
+
+作者本轮明确批准使用已审 K01–K05 制作 TEST A。下列改编图形和声音均为 B 项目自制，限本项目使用。制作部以代码生成，未购买、下载或嵌入第三方音效、照片、AI 图、档案、地图或配乐。工具和字体沿用下文许可记录，版本见 [独立锁文件](animatic/pnpm-lock.yaml)。[画板来源](boards/README.md) 和 [20 项校验值](boards/SHA256SUMS) 保持原样。
+
+| 来源或资产 | 执行方式与使用范围 |
+|---|---|
+| K01 · STATION_BASE、PERSON、SHADOW、CLOCK、WATCH、MARK | [只读准备](animatic/prepare.mjs) 取 platform、ink、hands。[站台和人物](animatic/cast.jsx) 扩展画幅、分层行走、抬腕和转身。A01–A05、A08、A09 共用杆脚与座椅，S1/S2 只区分先后。 |
+| K02 · Wrist | 复用腕表局部图形，按 TEST A 设为九点。未取尾声读数、两人同框、共同轴或汇聚环。A07 两条墨线各自止于地点符。 |
+| K03 · CHECK_DRAW | 复用手指、衣袖与铅笔轮廓。按笔尖位置分两段绘制笔迹，A02/A03 各一次，A08 复用。 |
+| K04 · MAP_L1 | 仅查验地图和时间轴分层约束。本轮无地图镜头。 |
+| K05 · DAYLIGHT_WINDOWS | 仅查验共同瞬间与两次先后抵达的区别。本轮无窗景或共同事件轴。 |
+| CARD、TITLE、REPLAY、SHADOW_STRIP、INK_LINES | [九段场景](animatic/scenes.jsx) 使用原约定卡、同源倒放与回放、纸面标题、无刻度影子条和缺字段卡。字体沿用 Noto Sans SC 500/700 转曲。 |
+| SFX_STEP_LEFT、SFX_STEP_RIGHT、SFX_AIR | [原始合成程序](animatic/sound.mjs) 固定种子 120526，以不同节奏的足跟、鞋底冲击及滤波噪声生成 wait.wav、travel.wav、air.wav。 |
+| SFX_PAPER、SFX_PENCIL、混音 | 同一程序用摩擦噪声和包络生成 paper.wav（含衣料、回溯、落桌）、pencil.wav。五路浮点信号混音、软限幅后输出 mix.wav，分轨单独保留余量。[时间、声像与增益](animatic/review/cues.json)。 |
+
+本地目录为 `animatic/out/`。六个 WAV 均在 audio/，各 70 秒、48 kHz、双声道 PCM16。三版 MP4 与 frames/ 下九张 PNG 均为 1920×1080。[文件名、用途和预览](animatic/README.md) · [媒体 SHA-256](animatic/review/media-sha256.txt) · [检查结果](animatic/report.md)。
+
+事实边界依据[分镜 §1](../../storyboard/sample-tests-v0.3.md)。两地同日，赶路者保留西侧出发地时间。09:00 来自约定与各自时钟。杆影不用于换算。未引入真实地点、日期、旅时或历史数据。受众界面按 V0.4.4 §2.8 执行。
+
 ## 静帧 V0.1 实际交付 · 2026-12-12
 
 [图像与源文件索引](boards/README.md) · [20 份制品的路径及 SHA-256](boards/SHA256SUMS) · [环境与检查](boards/report.md)

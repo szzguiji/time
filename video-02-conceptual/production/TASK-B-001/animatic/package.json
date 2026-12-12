@@ -1,0 +1,28 @@
+{
+  "name": "b-test-a-animatic",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.25.0",
+  "scripts": {
+    "build": "node prepare.mjs && node --import tsx frames.jsx",
+    "sample": "pnpm run build && node sample.mjs",
+    "picture": "pnpm run build && node render.mjs",
+    "sound": "node sound.mjs",
+    "mux": "node mux.mjs",
+    "render": "pnpm run picture && pnpm run sound && pnpm run mux",
+    "check": "node check.mjs"
+  },
+  "dependencies": {
+    "@fontsource/noto-sans-sc": "5.3.2",
+    "@remotion/bundler": "4.0.549",
+    "@remotion/renderer": "4.0.549",
+    "opentype.js": "1.3.4",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.549",
+    "sharp": "0.34.5",
+    "tsx": "4.23.15",
+    "@remotion/compositor-win32-x64-msvc": "4.0.549"
+  }
+}
