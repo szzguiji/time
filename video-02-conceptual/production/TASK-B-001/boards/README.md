@@ -1,6 +1,8 @@
 # B · TASK-B-001 静帧审阅
 
-**V0.1 · 2026-12-12 · 修改后复审**　[导演初审意见](director-review-v0.1.md) · [技术检查](report.md) · [来源与许可](../asset-manifest.md) · [审阅记录](../sample-review.md)
+**V0.2 · 2026-12-12 · 待导演部第二轮审查**　[导演初审意见](director-review-v0.1.md) · [修订说明与技术检查](report.md) · [来源与许可](../asset-manifest.md) · [审阅记录](../sample-review.md)
+
+V0.1 初审结论为「修改后复审」。本轮调整 K01 手腕插片、K02 换算路径、K05 三地共同事件标记。K03 和 K04 沿用原件。[查看 V0.1 画板](https://github.com/szzguiji/time/tree/b1a7e4ec306b0b56acc64e027b6840b668c8768d/video-02-conceptual/production/TASK-B-001/boards)
 
 按 [V0.4.3](../../../director/director-plan-v0.4.3-review.md)、[分镜 V0.2](../../../storyboard/sample-tests-v0.2.md) 和 [视觉规范](../visual-spec.md) 制作。均为导演示意，人物、场景、读数和地图属于思想实验。以下是五个独立视觉测试，排列顺序不代表影片的剪辑顺序。点缩略图可看原尺寸。
 
@@ -59,6 +61,6 @@ pnpm run render
 pnpm run check
 ```
 
-首次检查核对仓库内交付物。只需矢量稿时可用 `pnpm run svg`。完整静帧命令会重新写入 `vector/`、`full/`、`preview/` 和校验清单，复现后可用 `git diff -- SHA256SUMS` 比较版本。不同 Chrome 或平台下的抗锯齿可能产生像素差异。
+首次检查核对仓库内交付物。只需矢量稿时可用 `pnpm run svg`，内容未变的 SVG 不改写。渲染命令会生成 K01、K02、K05 全图和缩图并更新清单。K03、K04 各自的 SVG、全图、缩图均符合原清单时直接复用，文件缺失或校验不符时才重渲该组。可用 `git diff -- SHA256SUMS` 比较版本。不同 Chrome 或平台下的抗锯齿可能产生像素差异。
 
 本工程只注册五个 Still，未定义视频合成。静帧评审通过后才进入 TEST A 动态阶段。

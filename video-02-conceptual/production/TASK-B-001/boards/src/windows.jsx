@@ -1,5 +1,5 @@
 import React from 'react';
-import {paper,ink,series,Axis,gray} from './ink.jsx';
+import {paper,ink,series,Axis,gray,InkLine,Mark} from './ink.jsx';
 
 function Pine({x,y,s}){
   return <g transform={`translate(${x} ${y}) scale(${s})`}>
@@ -92,7 +92,19 @@ export function Windows(){
     <g transform="translate(118 223)"><Window name="ridge" lights={['#c9cac3','#fffef7']}><Mountains/></Window></g>
     <g transform="translate(702 223)"><Window name="city" lights={['#353633','#898a85']}><NightCity/></Window></g>
     <g transform="translate(1286 223)"><Window name="coast" lights={['#9c9c96','#f2f0e7']}><Harbour/></Window></g>
-    <path d="M96 338H1824" stroke={paper} strokeWidth="15"/>
-    <Axis x={960} y={338} width={1728} event spacing={48}/>
+    <path d="M98 207H1822V254H98Z" fill={paper}/>
+    <g data-site="ridge">
+      <InkLine d="M358 368L960 247" width={5}/>
+      <Mark x={358} y={368} watch size={76}/>
+    </g>
+    <g data-site="city">
+      <InkLine d="M960 368V247" width={5}/>
+      <Mark x={960} y={368} size={76}/>
+    </g>
+    <g data-site="coast">
+      <InkLine d="M1526 368L960 247" width={5}/>
+      <path data-mark="diamond" d="M1526 322L1572 368L1526 414L1480 368Z" fill={paper} stroke={ink} strokeWidth="10"/>
+    </g>
+    <Axis x={960} y={247} width={1724} event spacing={48} radius={37} ticksUp/>
   </>;
 }

@@ -1,5 +1,5 @@
 import React from 'react';
-import {mkdirSync,writeFileSync} from 'node:fs';
+import {existsSync,mkdirSync,readFileSync,writeFileSync} from 'node:fs';
 import {renderToStaticMarkup} from 'react-dom/server';
 import {names} from './names.mjs';
 import {Sheet,Type,Card} from './ink.jsx';
@@ -11,7 +11,8 @@ import {Closeups} from './hands.jsx';
 mkdirSync('vector',{recursive:true});
 function save(name,w,h,children) {
   const svg=renderToStaticMarkup(<Sheet label={'思想实验／导演示意 · '+name} w={w} h={h}>{children}</Sheet>);
-  writeFileSync('vector/'+name+'.svg',svg);
+  const path='vector/'+name+'.svg';
+  if (!existsSync(path) || readFileSync(path,'utf8')!==svg) writeFileSync(path,svg);
 }
 [Arrivals,Meeting,Closeups,Maps,Windows].forEach((Board,i)=>save(names[i],1920,1080,<>
   <Board/>

@@ -56,7 +56,10 @@ assert.ok(bases[0].includes('data-pole="735 726"') && new Set(bases).size===1);
 assert.deepEqual(captures(scenes.join(''),/data-shadow="(.)" transform="translate\(735 726\)"/g),['1','2','1']);
 assert.deepEqual(scenes.map(s=>count(s,'data-person=')),[1,1,2]);
 assert.match(scenes[1],/data-mask="watch-insert"/);
-assert.doesNotMatch(scenes[1],/data-clock="station"/);
+assert.doesNotMatch(scenes[1],/data-(clock|mount)="station"|data-mark="square"/);
+assert.match(scenes[1],/data-person="traveller" transform="translate\(251 714\).*cx="-89" cy="-205" r="12"/s);
+assert.match(scenes[1],/data-ink="path" d="M162 495V354L309 276".*<rect x="309" y="93".*data-detail="traveller-wrist".*data-clock="watch".*data-mark="triangle".*aria-label="09:00"/s);
+assert.equal(count(scenes[1],'data-clock='),1);
 for (const s of [arrivals,meeting,checks]) {
   assert.deepEqual(captures(s,/data-clock="(\w+)"/g),['station','watch']);
   assert.deepEqual(captures(s,/data-mark="(\w+)"/g),['square','triangle']);
@@ -68,15 +71,57 @@ for (const s of [arrivals,meeting,checks]) {
   assert.ok(captures(s,/aria-label="09:00" data-size="(\d+)"/g).every(v=>Number(v)>=100));
 }
 assert.equal(count(checks,'data-check="hand"'),2);
-assert.equal(count(meeting,'960 971" stroke='),4); // both paths plus their paper knockouts
-assert.match(meeting,/data-axis="time" transform="translate\(960 971\)"/);
+// Read the actual line segments, not just the names of the groups.
+const lines=s=>captures(s,/data-ink="path" d="([^"]+)"/g);
+function eventAt(s,x,y){
+  assert.equal(count(s,'data-axis="time"'),1);
+  assert.ok(s.includes('data-axis="time" transform="translate('+x+' '+y+')" stroke="#262626"'));
+  assert.match(s,/data-event="ring" r="\d+" stroke-width="10" fill="#F3F0E9"/);
+}
+eventAt(meeting,960,971);
+assert.match(meeting,/data-reference="station".*aria-label="车站所在地时间".*data-clock="station".*data-mark="square".*data-reference="watch".*aria-label="出发地时间".*data-detail="traveller-wrist".*data-clock="watch".*data-mark="triangle"/s);
+assert.equal(count(meeting,'data-shadow='),1);
+const origins=Array.from(meeting.matchAll(/transform="translate\(([\d.]+) ([\d.]+)\) scale\(([\d.]+)\)" data-mark=/g),
+  ([,x,y,k])=>[+x,Number(y)+31*k]);
+const transformOf=(s,re)=>s.match(re).slice(1).map(Number);
+const [wx,wy,ws]=transformOf(meeting,/data-detail="traveller-wrist" transform="translate\((\d+) (\d+)\) scale\(([\d.]+)\)"/);
+origins[1]=[wx+ws*origins[1][0],wy+ws*origins[1][1]];
+const [tx,ty,scale]=transformOf(meeting,/<g transform="translate\((\d+) (\d+)\) scale\(([\d.]+)\)"><svg [^>]*data-scene="together"/);
+const outline=scenes[2].match(/data-shadow="1"[^>]* d="([^"]+)"/)[1];
+const vertices=Array.from(outline.matchAll(/[ML](-?\d+) (-?\d+)/g),
+  ([,x,y])=>[tx+scale*(735+Number(x)),ty+scale*(726+Number(y))]);
+assert.equal(vertices.length,4);
+const routes=lines(meeting);
+assert.equal(routes.length,2);
+const raster=await sharp('full/'+names[1]+'.png').raw().toBuffer();
+for(const [i,d] of routes.entries()){
+  const [x,y]=transformOf(d,/^M(\d+) (\d+)L960 971$/);
+  const [mx,my]=origins[i];
+  assert.ok(Math.hypot(x-mx,y-my)<2,'start must touch the bottom of its place symbol');
+  const dx=960-x,dy=971-y,len=Math.hypot(dx,dy);
+  // A straight path stays clear if all four vertices lie on the same side
+  // of its supporting line, beyond the stroke and a paper margin.
+  const gap=Math.min(...vertices.map(([u,v])=>Math.sign(dx)*(dy*(u-x)-dx*(v-y))/len))-3.5;
+  assert.ok(gap>20,'path too close to pole shadow');
+  for(let j=0;j<=100;j++){
+    const t=(1-40/len)*j/100;
+    const offset=3*(Math.round(y+dy*t)*1920+Math.round(x+dx*t));
+    assert.ok(raster[offset]<80,'broken ink between sign and ring');
+  }
+  console.log('K02',i+1,[x,y],'to [960,971], shadow clearance >=',Math.floor(gap),'px');
+}
 assert.equal(count(maps,'data-mark="square"'),3);
 assert.equal(new Set(captures(maps,/data-origin="(\d+)"/g)).size,3);
 assert.equal(count(maps,'aria-label="0°"'),1);
 assert.equal(count(maps,'data-axis="time"'),1);
-assert.equal(count(windows,'data-window='),3);
-assert.equal(count(windows,'data-axis="time"'),1);
-assert.doesNotMatch(windows,/data-clock|marker-end/);
+eventAt(windows,960,247);
+const places=['ridge','city','coast'];
+assert.deepEqual(captures(windows,/data-window="(\w+)"/g),places);
+assert.deepEqual(captures(windows,/data-site="(\w+)"/g),places);
+assert.deepEqual(captures(windows,/data-mark="(\w+)"/g),['triangle','square','diamond']);
+assert.deepEqual(lines(windows),['M358 368L960 247','M960 368V247','M1526 368L960 247']);
+assert.doesNotMatch(windows,/data-clock|marker-(start|end)|\d\d:\d\d|→|←/);
+console.log('K05 geometry only: 3 site marks, 1 ring. Viewer interpretation requires review.');
 for(const n of ['card-original','card-question','card-filled','shadow-strip-1','shadow-strip-2']){
   const path='vector/'+n+'.svg';
   assert.ok(files.has(path));

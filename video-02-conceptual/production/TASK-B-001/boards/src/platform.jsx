@@ -1,5 +1,5 @@
 import React from 'react';
-import {paper,gray,ink,series,Clock,Type,Axis,InkLine,red,Readout} from './ink.jsx';
+import {paper,gray,ink,series,Clock,Type,Axis,InkLine,nine,Readout} from './ink.jsx';
 
 export function Shadow({state=1}) {
   return <path data-shadow={state} transform="translate(735 726)" fill={gray} opacity=".83"
@@ -67,7 +67,6 @@ export function StationBase(){
     <path d="M0 0H670L639 34L474 54H0Z" fill="#43433f"/>
     <path d="M0 0H680V15H0ZM0 40H623L534 53H0Z"/>
     <path d="M0 23H652M0 33H637" stroke="#82817c" strokeWidth="2"/>
-    <path d="M250 40V109H268V40Z"/>
   </g>;
 }
 
@@ -105,21 +104,42 @@ export function Person({travel=false,faceRight=false,x}) {
   </g>;
 }
 
+// One wrist detail for the arrival insert and the later conversion diagram.
+// Draw the hand, cuff and strap in the same local frame as the dial.
+function Wrist({x,y,scale=1,minutes}) {
+  return <g data-detail="traveller-wrist" transform={`translate(${x} ${y}) scale(${scale})`}>
+    <path fill="#96958f" d="M-39 -91L-105 -96L-157 -117Q-170 -122 -186 -111L-224 -82L-234 -48L-227 -29L-231 -8L-222 10L-224 29L-213 48L-206 68Q-204 82 -186 87L-124 95L-72 86L37 94L227 110V-116L101 -102Z"/>
+    <path d="M-155 -116L-119 -76L-130 -56L-178 -70L-192 -51L-227 -29M-222 10L-181 -5M-213 48L-167 35M-203 74L-164 65" fill="none" stroke={paper} strokeWidth="5" strokeLinejoin="round"/>
+    <path d="M126 -108L227 -116V110L122 101Z" fill={paper}/>
+    <path d="M143 -119H232V118H143Z"/>
+    <path d="M157 -119V118" stroke={gray} strokeWidth="4"/>
+    <Clock x={0} y={0} watch r={101} mark={78} minutes={minutes} strap={134}/>
+  </g>;
+}
+
+function WristInsert({wristX,wristY}) {
+  return <g data-mask="watch-insert">
+    <InkLine d={`M${wristX} ${wristY-14}V354L309 276`} width={4}/>
+    <path d="M298 103H698V474H298Z" fill={gray} opacity=".23"/>
+    <rect x="309" y="93" width="400" height="371" fill="#fcfaf4" stroke={ink} strokeWidth="5"/>
+    <Wrist x={509} y={210} scale={.82} minutes={nine}/>
+    <Readout x={509} y={431} size={110} minutes={nine}/>
+  </g>;
+}
+
 export function Platform({moment}) {
   const second=moment==='later', both=moment==='together';
-  const readout=both?null:{x:550,y:260,size:104};
+  const travellerX=both?542:251;
   return <svg width="946" height="928" overflow="hidden" data-scene={moment}>
     <StationBase/>
     <Shadow state={second?2:1}/>
     {!second && <Person x={both?307:220} faceRight={both}/>}
-    {(both||second) && <Person travel x={both?542:251}/>}
-    {second ? <g data-mask="watch-insert">
-      <path d="M138 64H402V374L138 362Z" fill={paper}/>
-      <path d="M132 68L386 68L409 360L119 374Z" fill="#e1dfd7"/>
-      <path d="M158 68H342L373 360L148 371Z" fill="#cccac2"/>
-      <Clock x={259} y={218} watch strap={144} readout={readout}/>
-    </g> : <Clock x={259} y={218} readout={readout}/>}
-    {both && <Clock x={572} y={218} watch minutes={508} strap={143}/>}
+    {(both||second) && <Person travel x={travellerX}/>}
+    {second && <WristInsert wristX={travellerX-89} wristY={714-205}/>}
+    {!second && !both && <g data-mount="station">
+      <path d="M250 40V109H268V40Z"/>
+      <Clock x={259} y={218} readout={{x:550,y:260,size:104}}/>
+    </g>}
   </svg>;
 }
 
@@ -129,18 +149,25 @@ export function Arrivals() {
     <g transform="translate(974 128)"><Platform moment="later"/></g>
   </>;
 }
+
 export function Meeting(){
   return <>
-    <g transform="translate(534 112) scale(.9)"><Platform moment="together"/></g>
-    <g transform="translate(116 309)">
-      <Readout x={217} y={-29} size={112}/>
-      <Type x={217} y={98} size={48}>车站所在地时间</Type>
-    </g>
-    <Type x={1582} y={404} size={50}>出发地时间</Type>
-    <InkLine d="M659 308H175Q120 308 120 363V637C120 940 733 863 960 971"/>
-    <InkLine d="M1146 265Q1175 247 1216 247H1745Q1800 247 1800 302V637C1800 940 1187 863 960 971"/>
+    <g transform="translate(558 137) scale(.85)"><Platform moment="together"/></g>
     <Type x={1815} y={96} size={48} align="end">明天九点（按车站所在地时间），车站见。</Type>
-    <path d="M1180 111H1521" stroke={red} strokeWidth="5"/>
-    <Axis x={960} y={971} width={1680} event/>
+    <g data-reference="station">
+      <Type x={324} y={314} size={51}>车站所在地时间</Type>
+      <Readout x={324} y={438} size={110}/>
+      <path d="M315 464H333V496H315ZM258 458H390V467H258Z"/>
+      <Clock x={324} y={615} r={132} mark={78}/>
+    </g>
+    <g data-reference="watch">
+      <Type x={1596} y={314} size={51}>出发地时间</Type>
+      <Wrist x={1596} y={615} scale={.88} minutes={508}/>
+    </g>
+    <g data-layer="conversion">
+      <InkLine d="M419 744L960 971" width={7} knockout={false}/>
+      <InkLine d="M1660 709L960 971" width={7} knockout={false}/>
+    </g>
+    <Axis x={960} y={971} width={1680} event radius={33}/>
   </>;
 }

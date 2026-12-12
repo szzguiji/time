@@ -84,17 +84,17 @@ export function Clock({x,y,r=120,watch=false,minutes=nine,readout,mark=74,strap=
   </g>;
 }
 
-export function Axis({x,y,width,event=false,spacing=40}) {
+export function Axis({x,y,width,event=false,spacing=40,radius=27,ticksUp=false}) {
   const n=Math.floor(width/2/spacing);
   return <g data-axis="time" transform={`translate(${x} ${y})`} stroke={ink}>
     <path d={`M${-width/2} 0h${width}`} strokeWidth="6"/>
-    {series(2*n+1,i=><path key={i} d={`M${(i-n)*spacing} 0v${(i-n)%5?15:32}`} strokeWidth="4"/>)}
-    {event && <circle data-event="ring" r="27" strokeWidth="10" fill={paper}/>}
+    {series(2*n+1,i=><path key={i} d={`M${(i-n)*spacing} 0v${(ticksUp?-1:1)*((i-n)%5?15:32)}`} strokeWidth="4"/>)}
+    {event && <circle data-event="ring" r={radius} strokeWidth="10" fill={paper}/>}
   </g>;
 }
-export function InkLine({d,width=6}) {
+export function InkLine({d,width=6,knockout=true}) {
   return <g fill="none" strokeLinecap="round">
-    <path d={d} stroke={paper} strokeWidth={width+10}/>
+    {knockout && <path d={d} stroke={paper} strokeWidth={width+10}/>}
     <path data-ink="path" d={d} stroke={ink} strokeWidth={width}/>
   </g>;
 }
