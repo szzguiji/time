@@ -1,7 +1,7 @@
 # TASK-A-001｜V3.3.2开场47秒样片
 
 - 作品：A / 历史叙事版
-- 状态：T1动态技术测试完成，导演已审阅并批准进入47秒完整动态样片制作；后续执行须遵守本任务的文字极简要求及[导演决定](director-decision-no-on-screen-notes-2026-12-12.md)。[T1测试记录](task-a-001-motion-test/README.md) · [第三轮静帧与工程](task-a-001-stills/r3/README.md) · [第二轮审片](task-a-001-stills/r2/README.md) · [首轮记录](task-a-001-stills/README.md)
+- 状态：T1动态技术测试完成；作者要求先制作[T1.1极简文字动态测试](task-a-001-t1-1-minimal-text.md)，等待导演审片。**47秒完整动态样片尚未获准开工。** 成片文字执行[导演决定](director-decision-no-on-screen-notes-2026-12-12.md)。[T1测试记录](task-a-001-motion-test/README.md) · [第三轮静帧与工程](task-a-001-stills/r3/README.md) · [第二轮审片](task-a-001-stills/r2/README.md) · [首轮记录](task-a-001-stills/README.md)
 - 基线：V3.3.2完整导演脚本、V3.3.2时间轴、V3.3.2导演方案
 - 目标：制作一段可供内部评审的47秒动态样片，验证叙事可懂度、档案视觉语言、钟表动画、声音节奏和低成本工作流。
 - 不在本任务范围：重写旁白；改动七章节、27段或720秒结构；制作纽约段、1884年会议段或整片；购买档案、素材或订阅；将AI生成画面冒充历史照片。
