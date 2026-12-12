@@ -1,4 +1,23 @@
-# 资产清单｜本轮制作前
+# 资产清单｜TASK-B-001
+
+## 静帧 V0.1 实际交付 · 2026-12-12
+
+[图像与源文件索引](boards/README.md) · [20 份制品的路径及 SHA-256](boards/SHA256SUMS) · [环境与检查](boards/report.md)
+
+图形作者为本项目 B 制作部（Codex 辅助编写矢量代码）。创作输入为本任务 CODEX-TASK、分镜 V0.2、视觉规范、V0.4.3 §§3–5、8.4。以 React 路径、图形、裁切和固定种子纸纹生成，未调用图像生成模型或使用图像提示词，未嵌入旧海报、摄影、现实地图或第三方插图。以下自制图形限本项目 B 静帧审阅，不另授第三方许可，正式片使用待作者确认。每组画板有 1920×1080 SVG、同尺寸 RGB PNG 和 360×203 PNG。
+
+| ID | 文件或组件 | 本次使用与状态 |
+|---|---|---|
+| STATION_BASE、PERSON_WAIT、PERSON_TRAVEL | [StationBase、Person、Platform](boards/src/platform.jsx) | K01、K02 同一 946×928 局部场景，纸剪影以衣摆、背包、姿势区分 |
+| SHADOW_S1、SHADOW_S2、SHADOW_STRIP | [Shadow、ShadowStrip](boards/src/platform.jsx) · [S1](boards/vector/shadow-strip-1.svg) · [S2](boards/vector/shadow-strip-2.svg) | 站台定性杆影，另导出 1720×124 无刻度纸边各一张 |
+| CLOCK_STATION、WATCH_ORIGIN、MARK_SQUARE、MARK_TRIANGLE | [Clock、Readout、Mark](boards/src/ink.jsx) | K01–K03 表盘、双针与等宽数字，K04 复用车站符 |
+| CHECK_DRAW | [CheckDraw](boards/src/hands.jsx) | K03 手、笔尖及自检笔迹末态，尚无逐笔动画 |
+| CARD | [Card](boards/src/ink.jsx) · [原约定](boards/vector/card-original.svg) · [问题](boards/vector/card-question.svg) · [补全](boards/vector/card-filled.svg) | 1540×250，补全文字为尾声概念测试排版，未改导演稿 |
+| INK_LINES、EVENT_AXIS | [InkLine、Axis](boards/src/ink.jsx) | K02 路径与环，K04 无环刻度，K05 贯穿三窗的共同参照 |
+| MAP_L1、DAYLIGHT_WINDOWS | [MapL1](boards/src/maps.jsx) · [Window](boards/src/windows.jsx) | K04 平面纸层，K05 三种虚构窗景，均为静帧 |
+| FONT_CN、FONT_NUM | [Noto Sans SC](https://github.com/google/fonts/tree/main/ofl/notosanssc) · [Fontsource 5.3.2](https://www.npmjs.com/package/@fontsource/noto-sans-sc/v/5.3.2) | 包内元数据 v41、Google Inc.、SIL OFL 1.1，核对包内 LICENSE。500/700 中文及拉丁子集，数字 0–9 的 700 字重字宽均为 590 字体单位。用 opentype.js 转为画面轮廓，无字体文件入库 |
+
+个人项目使用 [Remotion 免费许可](https://www.remotion.dev/license)，核对安装包 4.0.549 的 LICENSE.md。未采购或订阅。TITLE、REPLAY、全部 SFX 和动态绘制留待后续获批阶段。
 
 所有条目必须记录来源、权利/许可、创建方式与使用范围；AI 概念图仅内部创意参考，非历史照片，不能直接作为最终镜头。无购买、无外部历史图片、无外部音乐。本轮媒体大文件不直接进普通 Git；可通过本地/作者认可的制品存储交接。
 
@@ -15,7 +34,7 @@
 
 上述 AI 参考不进入公开成片；原生成参数与完整提示词当前未全部可复核，记为缺失，未来如要采用任何一张须补来源记录与权利核对。无需这些图片也可复现本轮矢量样片。
 
-## 拟制矢量／声音资产（全部待制作）
+## 原制作包拟制矢量／声音资产（计划留档，状态见上表）
 | ID | 交付建议 | 创建/许可目标 |
 |---|---|---|
 | STATION_BASE | station.svg/组件、固定杆/长椅/远景/钟框 | 原创矢量，仅 B |
