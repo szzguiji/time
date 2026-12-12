@@ -1,0 +1,14 @@
+PASS  OpenRaster CRC, stack order, all 8 RGBA planes and merged image match PNGs
+PASS  no transparent holes across dial or central pendulum aperture
+PASS  60 ticks, 12 extended ticks, both noon tips vertically aligned to within 1 px
+PASS  independent hour +65 degrees, changed bounds (931, 617, 1296, 1014)
+PASS  independent minute -50 degrees, changed bounds (534, 417, 994, 1002)
+PASS  independent pendulum +10 degrees, changed bounds (763, 1809, 1123, 2437)
+PASS  independent pendulum -10 degrees, changed bounds (847, 1809, 1208, 2437)
+PASS  zero reset, whole turns, nonfinite angles and pendulum travel guard
+PASS  13728 stopped samples at 24 Hz + last pre-signal float. Exact noon pixels at 0, 300.5, 571.999 and 572 s
+PASS  reference changes at 572 s from old Chicago to new Central standard time; no accumulated wait
+PASS  43201 whole seconds across 12 hours + fractional samples: hour 0.5 deg/min, minute 6 deg/min
+PASS  event rendering matches individual rotations at +0.5, +1.5, +60, +900, +3600, +43200 s
+PASS  negative and non-finite event inputs rejected
+clock.ora SHA256  53cba39add8b58d426233d6ced1c8c3f6ae809f6e1c760c761b607879242ca89
