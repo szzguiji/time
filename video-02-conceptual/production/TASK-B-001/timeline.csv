@@ -1,0 +1,10 @@
+shot_id,start_s,end_s,duration_s,start_frame,end_frame_exclusive,scene,assets,screen_text,sound_cue,gate
+A01,0,5,5,0,120,黑场与站台浮现,STATION_BASE;SHADOW_S1,,S01,无屏幕文字；无解说和历史年份
+A02,5,15,10,120,360,第一次到达,STATION_BASE;PERSON_WAIT;CLOCK_STATION;SHADOW_S1;MARK_SQUARE;CHECK_DRAW,09:00,S02,6.5–8秒地点符特写；人物自画勾；等待并离开
+A03,15,25,10,360,600,第二次到达,STATION_BASE;PERSON_TRAVEL;WATCH_ORIGIN;SHADOW_S2;MARK_TRIANGLE;CHECK_DRAW,09:00,S03,17.5–19秒地点符特写；车站钟读数不入画
+A04,25,32,7,600,768,空座位,STATION_BASE;SHADOW_S2,谁迟到了？,S04,25.5–27秒静默；27秒问题出现
+A05,32,38,6,768,912,倒放与约定卡,REPLAY;CARD,明天九点，车站见。,S05,视觉回溯不是物理倒流
+A06,38,45,7,912,1080,片名,TITLE,九点钟是谁的九点？,S06,45秒暂停盲测；未揭示
+A07,45,50,5,1080,1200,两种参照,CLOCK_STATION;WATCH_ORIGIN;MARK_SQUARE;MARK_TRIANGLE;INK_LINES,□ 车站所在地时间／△ 出发地时间／钟没坏，参照不同,S07,线分别连至各自参照；不汇聚
+A08,50,62,12,1200,1488,回看同机位与杆影,STATION_BASE;SHADOW_S1;SHADOW_S2;REPLAY,同一站台，不同瞬间,S08,50–55秒S1；55–60秒S2；60–62秒对比
+A09,62,70,8,1488,1680,影子条与缺失字段,SHADOW_STRIP;CARD,明天九点（按哪里的？），车站见。,S09,62–65秒抽出影子；65–70秒卡片；69–70秒留白
